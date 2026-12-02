@@ -148,3 +148,15 @@ http://127.0.0.1:8000/docs
 The notebook contains the data preparation, model training, evaluation, and monitoring workflow.
 
 The API uses the saved model artifact and the dependencies listed in `requirements.txt`.
+
+## Running Tests
+To install the testing packages, run:
+
+```bash
+pip install pytest httpx
+pytest Test/test_api.py
+```
+
+
+
+
