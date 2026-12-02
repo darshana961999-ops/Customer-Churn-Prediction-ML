@@ -103,9 +103,9 @@ The API was benchmarked using 100 requests.
 
 The measured latency percentiles were:
 
-- p50: 41.17 ms
-- p95: 116.62 ms
-- p99: 170.29 ms
+- p50: 48.25 ms
+- p95: 88.69 ms
+- p99: 108.49 ms
 
 These measurements represent the local benchmarking experiment and not performance on a deployed production cluster.
 
